@@ -4,6 +4,6 @@ It seems `ptpython` keeps using host libraries even if virtual environment is ac
 ```
 virtualenv venv
 . venv/bin/activate
-python install ptpython
+pip install ptpython
 python -m ptpython
 ```
